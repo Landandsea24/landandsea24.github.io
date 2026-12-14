@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="background" x1="144" y1="66" x2="1456" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#131C17"/>
+      <stop offset="1" stop-color="#090D0B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 416 -553 0 800 450)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D6A4F" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#0A0D0C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M54 0H0V54" stroke="#52B788" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1600v900H0z"/>
+  <path fill="url(#glow)" d="M0 0h1600v900H0z"/>
+  <path fill="url(#grid)" d="M0 0h1600v900H0z"/>
+  <path d="M0 450h1600M800 0v900" stroke="#74C69D" stroke-opacity=".09"/>
+  <circle cx="800" cy="450" r="262" stroke="#52B788" stroke-opacity=".22"/>
+  <circle cx="800" cy="450" r="206" stroke="#74C69D" stroke-opacity=".4" stroke-dasharray="3 12"/>
+  <ellipse cx="800" cy="450" rx="162" ry="78" transform="rotate(-24 800 450)" stroke="#74C69D" stroke-opacity=".66"/>
+  <ellipse cx="800" cy="450" rx="78" ry="162" transform="rotate(31 800 450)" stroke="#52B788" stroke-opacity=".5"/>
+  <circle cx="800" cy="450" r="54" fill="#13251B" stroke="#74C69D" stroke-opacity=".8"/>
+  <path d="M781 460c4-7 11-11 19-11s15 4 19 11M785 438h.01M815 438h.01" stroke="#74C69D" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="952" cy="371" r="8" fill="#74C69D"/>
+  <circle cx="642" cy="575" r="5" fill="#52B788"/>
+  <path d="M80 80h54M80 80v54M1520 80h-54M1520 80v54M80 820h54M80 820v-54M1520 820h-54M1520 820v-54" stroke="#52B788" stroke-opacity=".48"/>
+  <text x="84" y="126" fill="#74C69D" fill-opacity=".72" font-family="monospace" font-size="17" letter-spacing="3">FIELD NOTES / ENGINEERING ARCHIVE</text>
+  <text x="84" y="785" fill="#9BA8A1" fill-opacity=".64" font-family="monospace" font-size="14" letter-spacing="2">DESIGN  ·  BUILD  ·  TEST  ·  ITERATE</text>
+  <text x="1514" y="785" fill="#9BA8A1" fill-opacity=".55" font-family="monospace" font-size="13" text-anchor="end">REPLACE WITH PROJECT PHOTOGRAPH</text>
+</svg>

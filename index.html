@@ -1,16 +1,139 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Engineering Portfolio</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 4rem auto; padding: 0 1.5rem; line-height: 1.6; }
-    h1 { margin-bottom: 0.25rem; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0d0c">
+  <meta name="description" content="Landon Zimmerman is a mechanical engineering student at Penn State building robotics, mechatronics, and open-source hardware.">
+  <title>Landon Zimmerman — Mechanical Engineering &amp; Robotics</title>
+  <link rel="icon" href="assets/project-placeholder.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <h1>Hello, I'm [Your Name]</h1>
-  <p>Mechanical Engineering student building robotics and hardware projects. Portfolio coming soon.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="Landon Zimmerman, home">
+        <span class="wordmark-mark" aria-hidden="true">LZ</span>
+        <span>LANDON ZIMMERMAN</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle navigation</span>
+        <span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <!-- Replace #contact with the URL for your resume PDF. -->
+        <a class="button button-small button-outline" href="#contact">Resume <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> MECHANICAL ENGINEERING · PENN STATE</p>
+        <h1 id="hero-title">Landon<br><span>Zimmerman</span></h1>
+        <p class="hero-degree">B.S. Mechanical Engineering <span>(2024–2028)</span><br>The Pennsylvania State University</p>
+        <p class="hero-intro">I build at the intersection of robotics, mechatronics, and mechanical design—turning ambitious ideas into hardware people can test, learn from, and build on.</p>
+        <div class="hero-actions" aria-label="Social and contact links">
+          <!-- Replace #contact with your LinkedIn profile URL. -->
+          <a class="button button-primary" href="#contact">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="https://github.com/landandsea24" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <!-- Replace this placeholder email address with your preferred email. -->
+          <a class="button button-quiet" href="mailto:YOUR_EMAIL@example.com">Email <span aria-hidden="true">↗</span></a>
+          <!-- Replace #contact with the URL for your resume PDF. -->
+          <a class="button button-quiet" href="#contact">Resume PDF <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-core"><span>LZ</span><i></i></div>
+        <span class="visual-label label-top">FIELD NOTES / 2026</span>
+        <span class="visual-label label-bottom">DESIGN · BUILD · TEST</span>
+        <span class="visual-coordinate">40°47' N<br>77°52' W</span>
+      </div>
+      <a class="scroll-cue mono" href="#projects"><span aria-hidden="true">↓</span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="projects-section section shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SELECTED WORK <span class="eyebrow-rule" aria-hidden="true"></span> 2024—2026</p>
+          <h2 id="projects-title">Projects<span class="heading-period">.</span></h2>
+        </div>
+        <p class="section-note">Research, competition builds, and engineering that makes it out of the notebook.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter projects by category">
+        <button class="filter-button is-active" type="button" data-filter="All" aria-pressed="true">All <span data-filter-count="All"></span></button>
+        <button class="filter-button" type="button" data-filter="Robotics &amp; Research" aria-pressed="false">Robotics &amp; Research <span data-filter-count="Robotics &amp; Research"></span></button>
+        <button class="filter-button" type="button" data-filter="Competitions &amp; Leadership" aria-pressed="false">Competitions &amp; Leadership <span data-filter-count="Competitions &amp; Leadership"></span></button>
+        <button class="filter-button" type="button" data-filter="Industry &amp; Design" aria-pressed="false">Industry &amp; Design <span data-filter-count="Industry &amp; Design"></span></button>
+      </div>
+      <p class="project-status" id="project-status" role="status" aria-live="polite">Loading project archive…</p>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      <noscript><p class="notice notice-error">This portfolio needs JavaScript enabled to load the project archive.</p></noscript>
+    </section>
+
+    <section class="about-section section" id="about" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <div class="about-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2 id="about-title">Curiosity,<br>made <span>tangible.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>I’m a mechanical engineering student at Penn State who likes the hard part between a promising concept and a working machine. My work spans biologically inspired robots, combat robotics, optimization, and the systems that make hands-on engineering more accessible.</p>
+          <p>I learn by building, measuring, and iterating—and I care about sharing the process so more people can make the next version better.</p>
+          <div class="focus-list" aria-label="Areas of focus">
+            <span>ROBOTS &amp; LOCOMOTION</span><span>MECHANICAL DESIGN</span><span>OPEN-SOURCE HARDWARE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section shell" id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow">HAVE A GOOD PROBLEM?</p>
+      <div class="contact-layout">
+        <h2 id="contact-title">Let’s make<br><span>something move.</span></h2>
+        <div class="contact-copy">
+          <p>Interested in robotics, thoughtful hardware, or building something together? I’d be glad to hear from you.</p>
+          <!-- Replace this placeholder email address with your preferred email. -->
+          <a class="text-link" href="mailto:YOUR_EMAIL@example.com">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="contact-stamp mono">UNIVERSITY PARK, PA <span>·</span> OPEN TO COLLABORATION</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark footer-wordmark" href="#home"><span class="wordmark-mark" aria-hidden="true">LZ</span><span>LANDON ZIMMERMAN</span></a>
+      <p class="mono">© <span id="current-year">2026</span> LANDON ZIMMERMAN</p>
+      <div class="footer-links">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/landandsea24" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="detail-title">
+    <div class="dialog-shell">
+      <div class="dialog-topbar">
+        <span class="mono">PROJECT FILE <span id="detail-number">—</span></span>
+        <button class="icon-button dialog-close" type="button" aria-label="Close project details"><span aria-hidden="true">×</span></button>
+      </div>
+      <div id="project-detail"></div>
+      <div class="dialog-pagination">
+        <button class="text-button" type="button" id="previous-project"><span aria-hidden="true">←</span> Previous project</button>
+        <button class="text-button" type="button" id="next-project">Next project <span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>

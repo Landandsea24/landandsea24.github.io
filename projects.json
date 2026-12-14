@@ -1,0 +1,473 @@
+[
+  {
+    "id": "dracobot-quadcopter-lizard-robot",
+    "title": "DracoBot — Quadcopter-Integrated Lizard Robot",
+    "role": "Undergraduate Researcher",
+    "organization": "LIBR Lab, Penn State",
+    "date": "Fall 2026",
+    "category": "Robotics & Research",
+    "summary": "A research platform for multimodal terrestrial and aerial locomotion and complex gaits.",
+    "metrics": [
+      { "label": "Focus", "value": "Multimodal" },
+      { "label": "Platform", "value": "MuJoCo" },
+      { "label": "Workflow", "value": "Sim-to-real" }
+    ],
+    "overview": "DracoBot is a research platform exploring how a lizard-inspired robot can combine terrestrial and aerial locomotion while performing complex gaits.",
+    "engineering": [
+      "Developed the MuJoCo physics simulation for the platform.",
+      "Built a sim-to-real policy deployment workflow within Fall 2026."
+    ],
+    "results": "Established a simulation and policy-deployment workflow for research into multimodal locomotion.",
+    "skills": ["MuJoCo", "Physics simulation", "Robotics", "Locomotion", "Sim-to-real"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for a DracoBot quadcopter-integrated lizard robot prototype or simulation.",
+      "caption": "Replace with a DracoBot prototype or MuJoCo simulation image."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for a MuJoCo scene showing the DracoBot robot and its locomotion environment.",
+        "caption": "MuJoCo simulation scene"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for a DracoBot hardware test demonstrating its combined aerial and terrestrial platform.",
+        "caption": "Hardware and locomotion test"
+      }
+    ]
+  },
+  {
+    "id": "open-build-club",
+    "title": "Open Build Club — Open-Source Engineering Organization",
+    "role": "Founder & President",
+    "organization": "Penn State University Park",
+    "date": "Fall 2026 – Present",
+    "category": "Competitions & Leadership",
+    "summary": "A free, multidisciplinary club publishing open-source physical engineering projects for makers.",
+    "metrics": [
+      { "label": "Active builds", "value": "4" },
+      { "label": "Access", "value": "Free" },
+      { "label": "Focus", "value": "Open source" }
+    ],
+    "overview": "Founded a free, multidisciplinary engineering club focused on developing and publishing open-source physical engineering projects for maker communities to replicate and expand upon.",
+    "engineering": [
+      "Currently hosting four active projects: a 5-axis 3D printer build with Fractal Robotics, a smart desktop greenhouse, an AI-capable robotics platform, and an affordable RC hypercar.",
+      "The RC hypercar is powered by low-cost electric landscaping tools (weedwhacker)."
+    ],
+    "results": "Created a home for collaborative, replicable physical engineering projects at Penn State University Park.",
+    "skills": ["Open-source hardware", "Club leadership", "Project development", "Community building", "Mechanical design"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for Open Build Club members collaborating on an open-source engineering project.",
+      "caption": "Replace with an Open Build Club workshop or project photo."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the club's 5-axis 3D printer project developed with Fractal Robotics.",
+        "caption": "5-axis 3D printer build"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for one of the club's active maker projects, such as the desktop greenhouse or RC hypercar.",
+        "caption": "Open-source project in progress"
+      }
+    ]
+  },
+  {
+    "id": "bistable-cephalopod-undersea-robot",
+    "title": "Bistable Cephalopod-Inspired Undersea Robot",
+    "role": "Engineering Intern",
+    "organization": "PIPELINE Internship",
+    "date": "Summer 2026",
+    "category": "Industry & Design",
+    "summary": "Designed and tested an untethered undersea robot with cam-based, cephalopod-inspired propulsion.",
+    "metrics": [
+      { "label": "Speed", "value": "0.8 BL/s" },
+      { "label": "Propulsion", "value": "Cam-based" },
+      { "label": "Control", "value": "Untethered" }
+    ],
+    "overview": "Developed a novel undersea robot to test bistable locomotion for efficient, agile propulsion inspired by cephalopod pulse-jetting.",
+    "engineering": [
+      "Engineered a cam-based mechanical expansion system inspired by cephalopod pulse-jetting.",
+      "Individually performed FEA simulation, physical benchtop validation, and built a full demonstrative prototype.",
+      "Integrated untethered wireless communication and control."
+    ],
+    "results": "Achieved full planar locomotion and control across multiple water tests, reaching 0.8 body lengths per second at unoptimized weight.",
+    "skills": ["FEA", "Mechanical design", "Prototype fabrication", "Wireless communication", "Underwater robotics", "Testing"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for the cephalopod-inspired undersea robot prototype in a water test.",
+      "caption": "Replace with the undersea robot during a water test."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for a CAD or cutaway view of the robot's bistable cam-based expansion mechanism.",
+        "caption": "Cam-based expansion mechanism"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the completed untethered prototype demonstrating planar locomotion in water.",
+        "caption": "Untethered planar locomotion test"
+      }
+    ]
+  },
+  {
+    "id": "rc-car-body-optimization",
+    "title": "Closed-Loop RC Car Body Optimization Framework",
+    "role": "Student Engineer",
+    "organization": "Design Methodology Course, Penn State",
+    "date": "Spring 2026",
+    "category": "Industry & Design",
+    "summary": "Built an automated closed-loop workflow to optimize a 1/32-scale RC car body for track performance.",
+    "metrics": [
+      { "label": "Scale", "value": "1/32" },
+      { "label": "Workflow", "value": "Closed-loop" },
+      { "label": "Optimizer", "value": "Bayesian" }
+    ],
+    "overview": "Redesigned a 1/32-scale RC car body to maximize track performance by connecting design generation and automated optimization.",
+    "engineering": [
+      "Built an automated closed-loop design optimization framework.",
+      "Integrated nTop with a Python Bayesian optimizer."
+    ],
+    "results": "Created a connected optimization workflow for iterating on RC car body design and track performance.",
+    "skills": ["nTop", "Python", "Bayesian optimization", "Design automation", "Mechanical design"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for the optimized 1/32-scale RC car body or its CAD model.",
+      "caption": "Replace with the RC car body CAD or track-ready prototype."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for an nTop model showing the RC car body design.",
+        "caption": "nTop body design"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the Python Bayesian optimization loop or its design results.",
+        "caption": "Closed-loop optimization workflow"
+      }
+    ]
+  },
+  {
+    "id": "libr-vision-load-sensing-ros2",
+    "title": "LIBR Lab — Compact Robotics Vision, Load Sensing & ROS 2 Framework",
+    "role": "Undergraduate Researcher",
+    "organization": "LIBR Lab, Penn State",
+    "date": "2026",
+    "category": "Robotics & Research",
+    "summary": "Expanded a compact robot framework with onboard vision, load sensing, and ROS 2 communication.",
+    "metrics": [
+      { "label": "Framework", "value": "ROS 2" },
+      { "label": "Sensing", "value": "Vision + load" },
+      { "label": "Platform", "value": "Compact robot" }
+    ],
+    "overview": "Expanded the communication and sensing capabilities of a compact robotic framework in Penn State's Locomotion in Biology and Robotics (LIBR) Lab.",
+    "engineering": [
+      "Expanded the ROS 2 communication architecture.",
+      "Integrated onboard vision capabilities and load sensors into the compact robotic framework."
+    ],
+    "results": "Extended the lab's compact robotics framework with integrated vision and load sensing.",
+    "skills": ["ROS 2", "Robotics", "Computer vision", "Load sensing", "System integration"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for a compact LIBR Lab robot configured with onboard vision and load sensors.",
+      "caption": "Replace with a photo of the integrated compact robotics platform."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for onboard vision and load sensors integrated into the compact robot.",
+        "caption": "Onboard sensing integration"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for a ROS 2 system diagram or live robotics framework view.",
+        "caption": "ROS 2 communication framework"
+      }
+    ]
+  },
+  {
+    "id": "asme-combat-robotics-tournament-arena",
+    "title": "ASME Combat Robotics Tournament & Arena",
+    "role": "Tournament Organizer",
+    "organization": "ASME at Penn State",
+    "date": "Fall 2025 – Spring 2026",
+    "category": "Competitions & Leadership",
+    "summary": "Pitched and led Penn State's first combat robotics tournament and designed its impact-ready arena.",
+    "metrics": [
+      { "label": "Teams", "value": "12" },
+      { "label": "Organizations", "value": "7" },
+      { "label": "Arena FoS", "value": "2.0" }
+    ],
+    "overview": "Pitched and led Penn State's first-ever combat robotics tournament, coordinating teams across engineering organizations.",
+    "engineering": [
+      "Coordinated 12 teams across 7 different engineering organizations.",
+      "Led development of a high-safety steel-frame, polycarbonate arena with a factor of safety of 2.0.",
+      "Specified gasket rubber lining for impact absorption."
+    ],
+    "results": "The arena withstood the entire competition without damage, and the tournament is running again for a second year.",
+    "skills": ["Tournament organization", "Structural design", "Safety engineering", "Team coordination", "Arena fabrication"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for the steel-frame polycarbonate combat robotics arena at Penn State.",
+      "caption": "Replace with a wide photo of the completed competition arena."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the arena steel frame, polycarbonate panels, and gasket rubber impact lining.",
+        "caption": "Arena frame and impact lining"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for teams competing at the Penn State combat robotics tournament.",
+        "caption": "Tournament day"
+      }
+    ]
+  },
+  {
+    "id": "6lb-friction-driven-ring-spinner",
+    "title": "6 lb Friction-Driven Ring-Spinner Battlebot",
+    "role": "Team Lead",
+    "organization": "ASME Combat Robotics",
+    "date": "Fall 2025 – Spring 2026",
+    "category": "Competitions & Leadership",
+    "summary": "Led a 20-person team building a 6 lb ring-spinner battlebot with over 500 J of impact energy.",
+    "metrics": [
+      { "label": "Weight class", "value": "6 lb" },
+      { "label": "Impact energy", "value": "500+ J" },
+      { "label": "Result", "value": "3rd place" }
+    ],
+    "overview": "Led development of a novel friction-driven ring-spinning combat robot within the 6 lb weight limit.",
+    "engineering": [
+      "Directed a 20-person team across advanced mechanical design, simulation validation, and lightweighting.",
+      "Led RC circuitry and safety systems development."
+    ],
+    "results": "The robot delivered 500+ J of impact energy while staying within the 6 lb weight limit and placed 3rd overall in the competition.",
+    "skills": ["Team leadership", "Mechanical design", "Simulation", "Lightweighting", "RC circuitry", "Safety systems"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for the completed 6 lb friction-driven ring-spinner battlebot.",
+      "caption": "Replace with a photo of the battlebot ready for competition."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for a CAD assembly or mechanical detail of the friction-driven ring spinner.",
+        "caption": "Ring-spinner mechanical design"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the robot during a competition match or post-match inspection.",
+        "caption": "Competition build and testing"
+      }
+    ]
+  },
+  {
+    "id": "libr-tetherless-lizard-robot",
+    "title": "LIBR Lab — Tetherless Lizard-Inspired Robot",
+    "role": "Undergraduate Researcher",
+    "organization": "LIBR Lab, Penn State",
+    "date": "Fall 2025 – Spring 2026",
+    "category": "Robotics & Research",
+    "summary": "Integrated onboard computing and wireless ROS 2 communication for outdoor robot testing.",
+    "metrics": [
+      { "label": "Computer", "value": "Pi Zero 2 W" },
+      { "label": "Middleware", "value": "ROS 2" },
+      { "label": "Platform", "value": "Tetherless" }
+    ],
+    "overview": "Engineered tetherless onboard integration for a lizard-inspired robot in Penn State's Locomotion in Biology and Robotics (LIBR) Lab.",
+    "engineering": [
+      "Integrated a Raspberry Pi Zero 2 W onto the robot.",
+      "Configured ROS 2 wireless communication to support tetherless operation."
+    ],
+    "results": "The integration supported multiple outdoor field tests and public exhibitions.",
+    "skills": ["ROS 2", "Raspberry Pi Zero 2 W", "Wireless communication", "Robotics integration", "Field testing"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for the tetherless lizard-inspired research robot outdoors.",
+      "caption": "Replace with an outdoor field test of the lizard-inspired robot."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the Raspberry Pi Zero 2 W and electronics onboard the lizard-inspired robot.",
+        "caption": "Onboard computing integration"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the robot during an outdoor field test or public exhibition.",
+        "caption": "Field test or public exhibition"
+      }
+    ]
+  },
+  {
+    "id": "enersys-supply-chain-internship",
+    "title": "Supply Chain & Operations Engineering Internship",
+    "role": "Supply Chain & Operations Engineering Intern",
+    "organization": "EnerSys",
+    "date": "Summer 2025",
+    "category": "Industry & Design",
+    "summary": "Contributed market analysis, operations best-practice presentations, and global data validation.",
+    "metrics": [
+      { "label": "Focus", "value": "Operations" },
+      { "label": "Analysis", "value": "Market" },
+      { "label": "Data", "value": "Global" }
+    ],
+    "overview": "Collaborated with an intern team on work spanning satellite battery adoption, supply chain optimization, and global manufacturing data.",
+    "engineering": [
+      "Collaborated on a market analysis and presentation evaluating satellite battery adoption.",
+      "Developed informational supply chain optimization presentations to promote best practices across operations.",
+      "Validated a global manufacturing database."
+    ],
+    "results": "Contributed analysis and operational resources while supporting the validation of a global manufacturing database.",
+    "skills": ["Supply chain", "Operations engineering", "Market analysis", "Data validation", "Technical presentations"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for supply chain and operations engineering work completed during the EnerSys internship.",
+      "caption": "Replace with an approved internship presentation or workplace image."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for a market analysis presentation about satellite battery adoption.",
+        "caption": "Satellite battery market analysis"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for a supply chain optimization presentation or global manufacturing data review.",
+        "caption": "Operations and data validation"
+      }
+    ]
+  },
+  {
+    "id": "asme-rc-hovercraft",
+    "title": "ASME RC Hovercraft Competition",
+    "role": "Team Co-Lead",
+    "organization": "ASME at Penn State",
+    "date": "Fall 2024 – Spring 2025",
+    "category": "Competitions & Leadership",
+    "summary": "Co-led an RC hovercraft build focused on skirt design and component integration.",
+    "metrics": [
+      { "label": "Obstacle course", "value": "2nd place" },
+      { "label": "Top speed", "value": "10+ mph" },
+      { "label": "Build", "value": "RC hovercraft" }
+    ],
+    "overview": "Co-led development of an RC hovercraft over the 2024–2025 academic year, focusing on skirt design and component integration.",
+    "engineering": [
+      "Focused the team build on hovercraft skirt design.",
+      "Integrated components into a working RC craft."
+    ],
+    "results": "Placed 2nd in the obstacle course with tight turning performance and speeds upwards of 10 mph.",
+    "skills": ["Team leadership", "Mechanical design", "Skirt design", "Component integration", "RC systems"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for the RC hovercraft built for the ASME competition.",
+      "caption": "Replace with a photo of the completed RC hovercraft."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the hovercraft skirt and lift system.",
+        "caption": "Skirt design detail"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the hovercraft navigating the competition obstacle course.",
+        "caption": "Obstacle course run"
+      }
+    ]
+  },
+  {
+    "id": "artme-3d-filament-recycler",
+    "title": "ARTME 3D Filament Recycler",
+    "role": "Build Coordinator & Developer",
+    "organization": "Penn State",
+    "date": "2024 – 2025",
+    "category": "Competitions & Leadership",
+    "summary": "Coordinated over 100 components to build a multi-material campus filament recycler.",
+    "metrics": [
+      { "label": "Components", "value": "100+" },
+      { "label": "Capacity", "value": "1–3 kg/day" },
+      { "label": "Materials", "value": "Multiple" }
+    ],
+    "overview": "Coordinated and organized the additive manufacturing of more than 100 components and assembled a functional ARTME 3D filament recycler to support campus sustainability.",
+    "engineering": [
+      "Organized additive manufacturing and assembly across more than 100 components.",
+      "Built a recycler capable of processing failed prints across multiple materials."
+    ],
+    "results": "The functional recycler can recycle 1–3 kg of failed prints per day.",
+    "skills": ["Additive manufacturing", "Build coordination", "Assembly", "Sustainability", "Mechanical design"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for the assembled ARTME 3D filament recycler.",
+      "caption": "Replace with a photo of the completed filament recycler."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for 3D-printed components prepared for the filament recycler assembly.",
+        "caption": "Printed components and assembly"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the filament recycler processing failed campus 3D prints.",
+        "caption": "Recycling demonstration"
+      }
+    ]
+  },
+  {
+    "id": "eagle-scout-archery-target-holders",
+    "title": "Permanent In-Ground Archery Target Holders (Eagle Scout Project)",
+    "role": "Project Leader",
+    "organization": "Eagle Scout Service Project",
+    "date": "2024",
+    "category": "Competitions & Leadership",
+    "summary": "Designed permanent in-ground target holders and led volunteers through fabrication and installation.",
+    "metrics": [
+      { "label": "Project", "value": "Eagle Scout" },
+      { "label": "Focus", "value": "Installation" },
+      { "label": "Scope", "value": "Volunteer-led" }
+    ],
+    "overview": "Designed permanent in-ground archery target holders and led a volunteer team through fabrication and on-site installation according to engineering plans.",
+    "engineering": [
+      "Created engineering plans for permanent in-ground archery target holders.",
+      "Led volunteers through fabrication and on-site installation."
+    ],
+    "results": "Delivered installed archery target holders built to the project's engineering plans.",
+    "skills": ["Project leadership", "Engineering plans", "Fabrication", "Volunteer coordination", "Installation"],
+    "thumbnail": "assets/project-placeholder.svg",
+    "heroImage": {
+      "src": "assets/project-placeholder.svg",
+      "alt": "Placeholder for permanent in-ground archery target holders installed at the project site.",
+      "caption": "Replace with the installed archery target holders."
+    },
+    "gallery": [
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for the engineering plans or fabrication details for the target holders.",
+        "caption": "Plans and fabrication"
+      },
+      {
+        "src": "assets/project-placeholder.svg",
+        "alt": "Placeholder for volunteers installing the permanent in-ground archery target holders.",
+        "caption": "Volunteer installation"
+      }
+    ]
+  }
+]
