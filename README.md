@@ -61,4 +61,4 @@ Projects can optionally include a `links` array with `label` and HTTPS `url` val
 
 ## Updating Links
 
-In `index.html`, replace the commented LinkedIn, email, and resume placeholder links with your own URLs. The GitHub profile link is already set to `https://github.com/landandsea24`.
+The LinkedIn profile, email, and GitHub links are set in `index.html`. Update them there if your contact details change. The resume links point to `assets/Landon_Zimmerman_Resume.pdf`.

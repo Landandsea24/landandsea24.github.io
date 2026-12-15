@@ -14,11 +14,12 @@
     ],
     "overview": "DracoBot is a research platform exploring how a lizard-inspired robot can combine terrestrial and aerial locomotion while performing complex gaits.",
     "engineering": [
+      "Physically constructed the entire functional design, wired electronics, and developed control system Via Xbox Controller.",
       "Developed the MuJoCo physics simulation for the platform.",
-      "Built a sim-to-real policy deployment workflow within Fall 2026."
+      "Built a sim-to-real policy deployment workflow within Fall 2026 to identify effective forward gaits."
     ],
-    "results": "Established a simulation and policy-deployment workflow for research into multimodal locomotion.",
-    "skills": ["MuJoCo", "Physics simulation", "Robotics", "Locomotion", "Sim-to-real"],
+    "results": "Established a simulation and policy-deployment workflow alongside functional design for research into multimodal locomotion.",
+    "skills": ["MuJoCo", "Physics simulation", "Robotics", "Locomotion", "Sim-to-real, embedded electronics, Drone Systems, Prototyping, lightweighting"],
     "thumbnail": "assets/Dracobot.png",
     "heroImage": {
       "src": "assets/MujocoDracobot.png",
@@ -28,7 +29,7 @@
     "gallery": [
       {
         "src": "assets/Dracobot.png",
-        "alt": "DracoBot quadcopter-integrated lizard robot concept.",
+        "alt": "DracoBot quadcopter-integrated lizard robot.",
         "caption": "DracoBot robot concept"
       },
       {
@@ -40,7 +41,7 @@
   },
   {
     "id": "open-build-club",
-    "title": "Open Build Club — Open-Source Engineering Organization",
+    "title": "Open Build Club — Physical Open-Source Engineering Organization",
     "role": "Founder & President",
     "organization": "Penn State University Park",
     "date": "Fall 2026 – Present",
@@ -58,9 +59,9 @@
     ],
     "results": "Created a home for collaborative, replicable physical engineering projects at Penn State University Park.",
     "skills": ["Open-source hardware", "Club leadership", "Project development", "Community building", "Mechanical design"],
-    "thumbnail": "assets/OpenBuildTeam.png",
+    "thumbnail": "assets/OpenBuildLogo.png",
     "heroImage": {
-      "src": "assets/OpenBuildTeam.png",
+      "src": "assets/OpenBuildLogo.png",
       "alt": "Open Build Club members collaborating on engineering projects.",
       "caption": "Open Build Club team"
     },
@@ -79,6 +80,11 @@
         "src": "assets/OpenBuildCLubAffordableHypercar.png",
         "alt": "Affordable RC hypercar developed by Open Build Club.",
         "caption": "Affordable RC hypercar"
+      },
+      {
+        "src": "assets/OpenBuildTeam.png",
+        "alt": "Open Build Club's Executive Board.",
+        "caption": "Open Build Team!"
       }
     ]
   },
@@ -99,11 +105,13 @@
     "engineering": [
       "Engineered a cam-based mechanical expansion system inspired by cephalopod pulse-jetting.",
       "Individually performed FEA simulation, physical benchtop validation, and built a full demonstrative prototype.",
-      "Integrated untethered wireless communication and control."
+      "Integrated untethered wireless communication and control.",
+      "presented work to nval engineers and College of Engineering researchers"
     ],
     "results": "Achieved full planar locomotion and control across multiple water tests, reaching 0.8 body lengths per second at unoptimized weight.",
     "skills": ["FEA", "Mechanical design", "Prototype fabrication", "Wireless communication", "Underwater robotics", "Testing"],
     "thumbnail": "assets/UnderseaRobotSideVeiw.jpg",
+    "thumbnailFit": "contain",
     "heroImage": {
       "src": "assets/UnderseaRobotSideVeiw.jpg",
       "alt": "Side view of the bistable cephalopod-inspired undersea robot prototype.",

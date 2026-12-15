@@ -53,6 +53,12 @@ function validateProjects(data) {
     ["title", "role", "organization", "date", "category", "summary", "overview", "results", "thumbnail"].forEach((field) => {
       if (!isNonEmptyString(project[field])) throw new Error(`Project "${project.id}" has an invalid ${field}.`);
     });
+    if (project.thumbnailFit !== undefined && !["cover", "contain"].includes(project.thumbnailFit)) {
+      throw new Error(`Project "${project.id}" has an invalid thumbnail fit.`);
+    }
+    if (project.thumbnailPosition !== undefined && !isNonEmptyString(project.thumbnailPosition)) {
+      throw new Error(`Project "${project.id}" has an invalid thumbnail position.`);
+    }
     if (!CATEGORIES.includes(project.category) || project.category === "All") {
       throw new Error(`Project "${project.id}" has an unsupported category.`);
     }
@@ -110,6 +116,8 @@ function renderCard(project, index) {
   const image = element("img", "card-image");
   image.src = project.thumbnail;
   image.alt = `Photo of ${project.title}.`;
+  image.style.objectFit = project.thumbnailFit || "cover";
+  image.style.objectPosition = project.thumbnailPosition || "center";
   image.loading = "lazy";
   image.decoding = "async";
   const date = element("span", "project-date", project.date.toUpperCase());
