@@ -68,11 +68,17 @@ function validateProjects(data) {
     if (!project.skills.length || project.skills.some((skill) => !isNonEmptyString(skill))) {
       throw new Error(`Project "${project.id}" must have skills.`);
     }
-    if (!project.heroImage || !["src", "alt", "caption"].every((key) => isNonEmptyString(project.heroImage[key]))) {
+    if (!project.heroImage || !["src", "alt", "caption"].every((key) => isNonEmptyString(project.heroImage[key])) || (project.heroImage.fit !== undefined && !["cover", "contain"].includes(project.heroImage.fit))) {
       throw new Error(`Project "${project.id}" has an invalid hero image.`);
     }
-    if (!project.gallery.length || project.gallery.some((image) => !image || !["src", "alt", "caption"].every((key) => isNonEmptyString(image[key])))) {
+    if (!project.gallery.length || project.gallery.some((image) => !image || !["src", "alt", "caption"].every((key) => isNonEmptyString(image[key])) || (image.fit !== undefined && !["cover", "contain"].includes(image.fit)))) {
       throw new Error(`Project "${project.id}" has an invalid gallery.`);
+    }
+    if (project.links !== undefined && (
+      !Array.isArray(project.links)
+      || project.links.some((link) => !link || !isNonEmptyString(link.label) || !isNonEmptyString(link.url) || !/^https:\/\/[^\s/]+(?:\/|$)/.test(link.url))
+    )) {
+      throw new Error(`Project "${project.id}" has invalid supporting links.`);
     }
   });
 }
@@ -103,7 +109,7 @@ function renderCard(project, index) {
   const imageWrap = element("div", "card-image-wrap");
   const image = element("img", "card-image");
   image.src = project.thumbnail;
-  image.alt = `Project image placeholder; replace with a photo of ${project.title}.`;
+  image.alt = `Photo of ${project.title}.`;
   image.loading = "lazy";
   image.decoding = "async";
   const date = element("span", "project-date", project.date.toUpperCase());
@@ -147,6 +153,25 @@ function addSection(parent, title, content) {
   parent.append(section);
 }
 
+function addSupportingLinks(parent, links) {
+  const section = element("section", "detail-section detail-links");
+  section.append(element("h3", "", "Project Links"));
+  const linkList = element("div", "project-links");
+  links.forEach(({ label, url }) => {
+    const link = element("a", "project-link");
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.append(element("span", "", label));
+    const indicator = element("span", "", "↗");
+    indicator.setAttribute("aria-hidden", "true");
+    link.append(indicator);
+    linkList.append(link);
+  });
+  section.append(linkList);
+  parent.append(section);
+}
+
 function renderProjectDetail(project, index) {
   projectDetail.replaceChildren();
   detailNumber.textContent = `${String(index + 1).padStart(2, "0")} / ${String(projects.length).padStart(2, "0")}`;
@@ -169,6 +194,7 @@ function renderProjectDetail(project, index) {
   const heroImage = element("img");
   heroImage.src = project.heroImage.src;
   heroImage.alt = project.heroImage.alt;
+  if (project.heroImage.fit === "contain") heroImage.classList.add("image-contain");
   heroImage.loading = "lazy";
   hero.append(heroImage, element("figcaption", "", project.heroImage.caption));
 
@@ -184,6 +210,7 @@ function renderProjectDetail(project, index) {
   project.skills.forEach((skill) => skillList.append(element("span", "skill-tag", skill)));
   tools.append(skillList);
   sections.append(tools);
+  if (project.links?.length) addSupportingLinks(sections, project.links);
 
   const gallerySection = element("section", "detail-section detail-gallery");
   gallerySection.append(element("h3", "", "Media Gallery"));
@@ -193,6 +220,7 @@ function renderProjectDetail(project, index) {
     const image = element("img");
     image.src = item.src;
     image.alt = item.alt;
+    if (item.fit === "contain") image.classList.add("image-contain");
     image.loading = "lazy";
     figure.append(image, element("figcaption", "", item.caption));
     gallery.append(figure);

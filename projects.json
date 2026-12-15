@@ -19,22 +19,22 @@
     ],
     "results": "Established a simulation and policy-deployment workflow for research into multimodal locomotion.",
     "skills": ["MuJoCo", "Physics simulation", "Robotics", "Locomotion", "Sim-to-real"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/Dracobot.png",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for a DracoBot quadcopter-integrated lizard robot prototype or simulation.",
-      "caption": "Replace with a DracoBot prototype or MuJoCo simulation image."
+      "src": "assets/MujocoDracobot.png",
+      "alt": "MuJoCo simulation of the DracoBot lizard-inspired robot with its integrated quadcopter.",
+      "caption": "DracoBot multimodal locomotion simulation"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for a MuJoCo scene showing the DracoBot robot and its locomotion environment.",
-        "caption": "MuJoCo simulation scene"
+        "src": "assets/Dracobot.png",
+        "alt": "DracoBot quadcopter-integrated lizard robot concept.",
+        "caption": "DracoBot robot concept"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for a DracoBot hardware test demonstrating its combined aerial and terrestrial platform.",
-        "caption": "Hardware and locomotion test"
+        "src": "assets/MujocoDracobot.png",
+        "alt": "Rendered DracoBot robot in its simulated locomotion environment.",
+        "caption": "Simulation and locomotion test"
       }
     ]
   },
@@ -58,22 +58,27 @@
     ],
     "results": "Created a home for collaborative, replicable physical engineering projects at Penn State University Park.",
     "skills": ["Open-source hardware", "Club leadership", "Project development", "Community building", "Mechanical design"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/OpenBuildTeam.png",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for Open Build Club members collaborating on an open-source engineering project.",
-      "caption": "Replace with an Open Build Club workshop or project photo."
+      "src": "assets/OpenBuildTeam.png",
+      "alt": "Open Build Club members collaborating on engineering projects.",
+      "caption": "Open Build Club team"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the club's 5-axis 3D printer project developed with Fractal Robotics.",
+        "src": "assets/OpenBuildClub5axisprinter.png",
+        "alt": "Open Build Club's 5-axis 3D printer project.",
         "caption": "5-axis 3D printer build"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for one of the club's active maker projects, such as the desktop greenhouse or RC hypercar.",
-        "caption": "Open-source project in progress"
+        "src": "assets/OpenBuildClubSWARMRobot.jpeg",
+        "alt": "Open Build Club SWARM robot project.",
+        "caption": "SWARM robotics project"
+      },
+      {
+        "src": "assets/OpenBuildCLubAffordableHypercar.png",
+        "alt": "Affordable RC hypercar developed by Open Build Club.",
+        "caption": "Affordable RC hypercar"
       }
     ]
   },
@@ -98,22 +103,38 @@
     ],
     "results": "Achieved full planar locomotion and control across multiple water tests, reaching 0.8 body lengths per second at unoptimized weight.",
     "skills": ["FEA", "Mechanical design", "Prototype fabrication", "Wireless communication", "Underwater robotics", "Testing"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/UnderseaRobotSideVeiw.jpg",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for the cephalopod-inspired undersea robot prototype in a water test.",
-      "caption": "Replace with the undersea robot during a water test."
+      "src": "assets/UnderseaRobotSideVeiw.jpg",
+      "alt": "Side view of the bistable cephalopod-inspired undersea robot prototype.",
+      "caption": "Cephalopod-inspired undersea robot"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for a CAD or cutaway view of the robot's bistable cam-based expansion mechanism.",
-        "caption": "Cam-based expansion mechanism"
+        "src": "assets/underseaRobotComponents.jpg",
+        "alt": "Mechanical components of the bistable undersea robot.",
+        "caption": "Robot components"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the completed untethered prototype demonstrating planar locomotion in water.",
-        "caption": "Untethered planar locomotion test"
+        "src": "assets/2026 Zimmerman, Landon - Overview.jpg",
+        "alt": "Overview poster describing the cephalopod-inspired undersea robot and its testing.",
+        "caption": "Undersea robot project overview"
+      },
+      {
+        "src": "assets/2026 Zimmerman, Landon - Poster.jpg",
+        "alt": "Research poster presenting the bistable cephalopod-inspired undersea robot.",
+        "caption": "Undersea robot research poster",
+        "fit": "contain"
+      }
+    ],
+    "links": [
+      {
+        "label": "arXiv research paper",
+        "url": "https://arxiv.org/pdf/2603.05837"
+      },
+      {
+        "label": "PIPELINE project showcase",
+        "url": "https://pipeline.psu.edu/project-showcase/2025-2026-projects/landon-zimmerman"
       }
     ]
   },
@@ -137,22 +158,22 @@
     ],
     "results": "Created a connected optimization workflow for iterating on RC car body design and track performance.",
     "skills": ["nTop", "Python", "Bayesian optimization", "Design automation", "Mechanical design"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/Ntop_closed_loop_carBody.png",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for the optimized 1/32-scale RC car body or its CAD model.",
-      "caption": "Replace with the RC car body CAD or track-ready prototype."
+      "src": "assets/Ntop_closed_loop_carBody.png",
+      "alt": "nTop model of the optimized 1/32-scale RC car body.",
+      "caption": "Closed-loop RC car body optimization"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for an nTop model showing the RC car body design.",
-        "caption": "nTop body design"
+        "src": "assets/OptimizedCarChassis.jpg",
+        "alt": "Optimized RC car chassis produced through the design workflow.",
+        "caption": "Optimized chassis"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the Python Bayesian optimization loop or its design results.",
-        "caption": "Closed-loop optimization workflow"
+        "src": "assets/Ntop_closed_loop_carBody.png",
+        "alt": "Generated RC car body design in nTop.",
+        "caption": "nTop body design"
       }
     ]
   },
@@ -176,22 +197,17 @@
     ],
     "results": "Extended the lab's compact robotics framework with integrated vision and load sensing.",
     "skills": ["ROS 2", "Robotics", "Computer vision", "Load sensing", "System integration"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/sensorLizardRobotMineTest.jpeg",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for a compact LIBR Lab robot configured with onboard vision and load sensors.",
-      "caption": "Replace with a photo of the integrated compact robotics platform."
+      "src": "assets/sensorLizardRobotMineTest.jpeg",
+      "alt": "Compact lizard-inspired robot during an outdoor sensing test.",
+      "caption": "Integrated sensing platform in the field"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for onboard vision and load sensors integrated into the compact robot.",
-        "caption": "Onboard sensing integration"
-      },
-      {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for a ROS 2 system diagram or live robotics framework view.",
-        "caption": "ROS 2 communication framework"
+        "src": "assets/LizardLeaves.jpg",
+        "alt": "Lizard-inspired robot operating outdoors among leaves.",
+        "caption": "Outdoor robot test"
       }
     ]
   },
@@ -216,22 +232,28 @@
     ],
     "results": "The arena withstood the entire competition without damage, and the tournament is running again for a second year.",
     "skills": ["Tournament organization", "Structural design", "Safety engineering", "Team coordination", "Arena fabrication"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/260054-psn-asme-battlebots_0.jpg",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for the steel-frame polycarbonate combat robotics arena at Penn State.",
-      "caption": "Replace with a wide photo of the completed competition arena."
+      "src": "assets/BattlebotArena.jpg",
+      "alt": "Penn State combat robotics competition arena.",
+      "caption": "Combat robotics tournament arena"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the arena steel frame, polycarbonate panels, and gasket rubber impact lining.",
+        "src": "assets/260054-psn-asme-battlebots_0.jpg",
+        "alt": "ASME combat robotics arena and tournament setup.",
         "caption": "Arena frame and impact lining"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for teams competing at the Penn State combat robotics tournament.",
+        "src": "assets/Battlebotinarena.jpg",
+        "alt": "Combat robot competing inside the tournament arena.",
         "caption": "Tournament day"
+      }
+    ],
+    "links": [
+      {
+        "label": "Penn State Engineering news",
+        "url": "https://www.psu.edu/news/engineering/story/student-run-combat-robotics-competition-showcase-engineering-innovation"
       }
     ]
   },
@@ -255,22 +277,22 @@
     ],
     "results": "The robot delivered 500+ J of impact energy while staying within the 6 lb weight limit and placed 3rd overall in the competition.",
     "skills": ["Team leadership", "Mechanical design", "Simulation", "Lightweighting", "RC circuitry", "Safety systems"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/BattlebotAesthetic.jpg",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for the completed 6 lb friction-driven ring-spinner battlebot.",
-      "caption": "Replace with a photo of the battlebot ready for competition."
+      "src": "assets/BattlebotAesthetic.jpg",
+      "alt": "Completed 6 lb friction-driven ring-spinner battlebot.",
+      "caption": "Ring-spinner battlebot"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for a CAD assembly or mechanical detail of the friction-driven ring spinner.",
-        "caption": "Ring-spinner mechanical design"
+        "src": "assets/BattlebotsCompetition.jpg",
+        "alt": "Battlebot competing at the ASME combat robotics tournament.",
+        "caption": "Competition match"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the robot during a competition match or post-match inspection.",
-        "caption": "Competition build and testing"
+        "src": "assets/Battlebotinarena.jpg",
+        "alt": "Battlebot inside the competition arena.",
+        "caption": "Arena testing"
       }
     ]
   },
@@ -294,22 +316,22 @@
     ],
     "results": "The integration supported multiple outdoor field tests and public exhibitions.",
     "skills": ["ROS 2", "Raspberry Pi Zero 2 W", "Wireless communication", "Robotics integration", "Field testing"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/LizardLeaves.jpg",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for the tetherless lizard-inspired research robot outdoors.",
-      "caption": "Replace with an outdoor field test of the lizard-inspired robot."
+      "src": "assets/LizardLeaves.jpg",
+      "alt": "Lizard-inspired robot during an outdoor field test.",
+      "caption": "Tetherless lizard robot field test"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the Raspberry Pi Zero 2 W and electronics onboard the lizard-inspired robot.",
+        "src": "assets/sensorLizardRobotMineTest.jpeg",
+        "alt": "Lizard-inspired robot carrying onboard sensing hardware during a test.",
         "caption": "Onboard computing integration"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the robot during an outdoor field test or public exhibition.",
-        "caption": "Field test or public exhibition"
+        "src": "assets/LizardLeaves.jpg",
+        "alt": "Tetherless lizard-inspired robot operating outdoors.",
+        "caption": "Outdoor field test"
       }
     ]
   },
@@ -334,22 +356,22 @@
     ],
     "results": "Contributed analysis and operational resources while supporting the validation of a global manufacturing database.",
     "skills": ["Supply chain", "Operations engineering", "Market analysis", "Data validation", "Technical presentations"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/EnersysHQ.png",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for supply chain and operations engineering work completed during the EnerSys internship.",
-      "caption": "Replace with an approved internship presentation or workplace image."
+      "src": "assets/Enersysinternphoto.jpg",
+      "alt": "EnerSys internship team photo.",
+      "caption": "EnerSys internship"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for a market analysis presentation about satellite battery adoption.",
-        "caption": "Satellite battery market analysis"
+        "src": "assets/EnersysHQ.png",
+        "alt": "EnerSys headquarters.",
+        "caption": "EnerSys headquarters"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for a supply chain optimization presentation or global manufacturing data review.",
-        "caption": "Operations and data validation"
+        "src": "assets/Enersysinternphoto.jpg",
+        "alt": "Interns collaborating during the EnerSys internship.",
+        "caption": "Internship team"
       }
     ]
   },
@@ -373,22 +395,22 @@
     ],
     "results": "Placed 2nd in the obstacle course with tight turning performance and speeds upwards of 10 mph.",
     "skills": ["Team leadership", "Mechanical design", "Skirt design", "Component integration", "RC systems"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/Hovercraft.jpg",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for the RC hovercraft built for the ASME competition.",
-      "caption": "Replace with a photo of the completed RC hovercraft."
+      "src": "assets/Hovercraft.jpg",
+      "alt": "RC hovercraft built for the ASME competition.",
+      "caption": "Completed RC hovercraft"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the hovercraft skirt and lift system.",
-        "caption": "Skirt design detail"
+        "src": "assets/HovercraftCAD.jpg",
+        "alt": "CAD model of the RC hovercraft.",
+        "caption": "Hovercraft CAD model"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the hovercraft navigating the competition obstacle course.",
-        "caption": "Obstacle course run"
+        "src": "assets/hovercraftRace.jpg",
+        "alt": "RC hovercraft racing in competition.",
+        "caption": "Competition race"
       }
     ]
   },
@@ -412,21 +434,21 @@
     ],
     "results": "The functional recycler can recycle 1–3 kg of failed prints per day.",
     "skills": ["Additive manufacturing", "Build coordination", "Assembly", "Sustainability", "Mechanical design"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/Filament%20Recycler.jpg",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for the assembled ARTME 3D filament recycler.",
-      "caption": "Replace with a photo of the completed filament recycler."
+      "src": "assets/Filament%20Recycler.jpg",
+      "alt": "Assembled ARTME 3D filament recycler.",
+      "caption": "Completed filament recycler"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for 3D-printed components prepared for the filament recycler assembly.",
-        "caption": "Printed components and assembly"
+        "src": "assets/FilamentRecyclerExample.jpeg",
+        "alt": "Filament recycler components and recycled material example.",
+        "caption": "Recycler components"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the filament recycler processing failed campus 3D prints.",
+        "src": "assets/Filament%20Recycler.jpg",
+        "alt": "Completed campus filament recycler.",
         "caption": "Recycling demonstration"
       }
     ]
@@ -451,22 +473,22 @@
     ],
     "results": "Delivered installed archery target holders built to the project's engineering plans.",
     "skills": ["Project leadership", "Engineering plans", "Fabrication", "Volunteer coordination", "Installation"],
-    "thumbnail": "assets/project-placeholder.svg",
+    "thumbnail": "assets/Eagllescoutprojectcomplete.jpg",
     "heroImage": {
-      "src": "assets/project-placeholder.svg",
-      "alt": "Placeholder for permanent in-ground archery target holders installed at the project site.",
-      "caption": "Replace with the installed archery target holders."
+      "src": "assets/Eagllescoutprojectcomplete.jpg",
+      "alt": "Completed permanent in-ground archery target holders.",
+      "caption": "Installed archery target holders"
     },
     "gallery": [
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for the engineering plans or fabrication details for the target holders.",
-        "caption": "Plans and fabrication"
+        "src": "assets/Eaglescoutprojectinprogress.jpg",
+        "alt": "Archery target holder installation in progress.",
+        "caption": "Fabrication in progress"
       },
       {
-        "src": "assets/project-placeholder.svg",
-        "alt": "Placeholder for volunteers installing the permanent in-ground archery target holders.",
-        "caption": "Volunteer installation"
+        "src": "assets/EaglescoutprojectinprogressAssembling.jpg",
+        "alt": "Archery target holders being assembled during the Eagle Scout project.",
+        "caption": "Volunteer assembly"
       }
     ]
   }

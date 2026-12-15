@@ -55,7 +55,9 @@ The project card, filters, and shared detail view are generated from this file. 
 }
 ```
 
-The current entries use `assets/project-placeholder.svg` for thumbnails, hero images, and gallery images. Replace these paths with real photographs and update the accompanying alt text and captions when project images are ready.
+Project thumbnails, hero images, and galleries use the matching photographs and diagrams in `assets/`. The `Resume` navigation link opens the embedded PDF section; its open/download link points to `assets/Landon_Zimmerman_Resume.pdf`.
+
+Projects can optionally include a `links` array with `label` and HTTPS `url` values. These are shown as supporting resources in that project's detail view.
 
 ## Updating Links
 
