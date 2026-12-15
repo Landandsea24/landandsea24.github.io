@@ -26,8 +26,7 @@
         <a href="#projects">Projects</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
-        <!-- Replace #contact with the URL for your resume PDF. -->
-        <a class="button button-small button-outline" href="#contact">Resume <span aria-hidden="true">↗</span></a>
+        <a class="button button-small button-outline" href="#resume">Resume <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
@@ -36,7 +35,10 @@
     <section class="hero shell" id="home" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> MECHANICAL ENGINEERING · PENN STATE</p>
-        <h1 id="hero-title">Landon<br><span>Zimmerman</span></h1>
+        <div class="hero-title-row">
+          <h1 id="hero-title">Landon<br><span>Zimmerman</span></h1>
+          <img class="hero-team-photo" src="assets/BattlebotTeamPhoto.jpg" alt="Landon with the Penn State combat robotics team; red arrows identify him." width="2250" height="1792">
+        </div>
         <p class="hero-degree">B.S. Mechanical Engineering <span>(2024–2028)</span><br>The Pennsylvania State University</p>
         <p class="hero-intro">Passionate towards Mechatronics, and Design. Seeking Summer 2027 Internship</p>
         <div class="hero-actions" aria-label="Social and contact links">
@@ -45,8 +47,7 @@
           <a class="button button-quiet" href="https://github.com/landandsea24" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           <!-- Replace this placeholder email address with your preferred email. -->
           <a class="button button-quiet" href="mailto:Landon@psu.edu">Email <span aria-hidden="true">↗</span></a>
-          <!-- Replace #contact with the URL for your resume PDF. -->
-          <a class="button button-quiet" href="#contact">Resume PDF <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="assets/Landon_Zimmerman_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="hero-visual" aria-hidden="true">
@@ -78,6 +79,19 @@
       <p class="project-status" id="project-status" role="status" aria-live="polite">Loading project archive…</p>
       <div class="project-grid" id="project-grid" aria-live="polite"></div>
       <noscript><p class="notice notice-error">This portfolio needs JavaScript enabled to load the project archive.</p></noscript>
+    </section>
+
+    <section class="resume-section section shell" id="resume" aria-labelledby="resume-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">QUALIFICATIONS <span class="eyebrow-rule" aria-hidden="true"></span> PDF</p>
+          <h2 id="resume-title">Resume<span class="heading-period">.</span></h2>
+        </div>
+        <a class="button button-outline" href="assets/Landon_Zimmerman_Resume.pdf" target="_blank" rel="noopener noreferrer">Open or download PDF <span aria-hidden="true">↗</span></a>
+      </div>
+      <iframe class="resume-viewer" src="assets/Landon_Zimmerman_Resume.pdf" title="Landon Zimmerman's resume" loading="lazy">
+        <p>Your browser can’t display the embedded resume. <a href="assets/Landon_Zimmerman_Resume.pdf">Open the resume PDF</a>.</p>
+      </iframe>
     </section>
 
     <section class="contact-section section shell" id="contact" aria-labelledby="contact-title">
